@@ -1,0 +1,1 @@
+$$\int_{-\infty}^\infty \frac{1}{1 + x^2} \, \mathrm{d}x = \frac{\pi}{2}$$
